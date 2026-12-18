@@ -1,0 +1,9 @@
+PhotoDev licence
+
+You may install and use PhotoDev free of charge, on your own computers. It isn't sold; donations, through GitHub Sponsors, are welcome and never required.
+
+PhotoDev is provided as is, without warranty of any kind. Its author isn't liable for any loss or damage from its use, including loss of photos, edits, ratings or time. PhotoDev never changes what's in a photo's file: it keeps your edits in a file of its own beside each photo, and writes a RAW file's rating and keywords to its XMP sidecar. It renames a photo, or moves it to the Trash, only when you ask. Keep backups of your photos all the same.
+
+You may not sell, rent or pass on copies of PhotoDev, nor change, decompile or reverse-engineer it, except where the law allows. This licence covers PhotoDev's own program only. The open-source libraries it includes keep their own licences, listed in its third-party notices. Lensfun's lens database, which PhotoDev ships converted as its own file, lensfun.json, stays under the Creative Commons Attribution-ShareAlike 3.0 licence: you may use, copy and share that file under that licence's terms, whatever this licence says.
+
+© 2026 Felipe Kühne. All rights reserved.
